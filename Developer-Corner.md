@@ -13,7 +13,7 @@ sudo docker compose -f devel-template.yaml up -d
 
 You can follow the installation progress with 
 ```console
-sudo docker logs --follow drumee
+sudo docker logs --follow drumee-devel
 ```
 
 Once the installation complted, you'll receive the addmin password reset link at the provide email address.
