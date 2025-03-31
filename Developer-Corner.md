@@ -20,6 +20,11 @@ If you missed out the logs.
 ```console
 sudo docker exec perdrix cat /data/tmp/welcome.html
 ```
+Once the installation successfully completed, you need to update domain name resolver
+```console
+sudo vi /etc/dhcp/dhclient.conf
+```
+And add *prendend domain-name-servers PRIVATE_IP4* where PRIVATE_IP4 being your private IP4 address
 # How to contribute to Drumee Team
 
 ## Backend
