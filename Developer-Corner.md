@@ -62,18 +62,7 @@ Check everything is fine
 ```console
 drumee list
 ```
-You should see something like this
-┌────┬────────────────────┬──────────┬──────┬───────────┬──────────┬──────────┐
-│ id │ name               │ mode     │ ↺    │ status    │ cpu      │ memory   │
-├────┼────────────────────┼──────────┼──────┼───────────┼──────────┼──────────┤
-│ 5  │ devel              │ fork     │ 0    │ online    │ 0%       │ 125.0mb  │
-│ 6  │ devel/service      │ fork     │ 0    │ online    │ 0%       │ 123.5mb  │
-│ 0  │ main               │ fork     │ 0    │ online    │ 0%       │ 57.4mb   │
-│ 1  │ main/service       │ cluster  │ 0    │ online    │ 0%       │ 55.2mb   │
-│ 2  │ main/service       │ cluster  │ 0    │ online    │ 0%       │ 56.4mb   │
-│ 3  │ main/service       │ cluster  │ 0    │ online    │ 0%       │ 57.0mb   │
-│ 4  │ main/service       │ cluster  │ 0    │ online    │ 0%       │ 56.8mb   │
-└────┴────────────────────┴──────────┴──────┴───────────┴──────────┴──────────┘
+You should see all Drumee processes 
 
 There are here two endpoint: main and devel.
 Main endpoint is reachable through /-/
@@ -82,9 +71,31 @@ Endng slash matters
 
 If you need more details about endpoint concept, head to this [page](https://github.com/drumee/sdk/wiki)
 
+Check server logs with 
+```console
+drumee log devel
+```
+
+```console
+drumee log devel/service
+```
+
 ## Frontend 
 
 ```console
 git clone git@github.com:drumee/ui-team.git
 cd ui-team && npm i
+```
+After installation, a directory named .dev-tools.rc
+Get into the directory and change env variables accordingly to your environment
+```console
+cd .dev-tools.rc
+vi devel.sh
+
+```
+Now, yo can start playing
+```console
+cd ..
+npm run dev
+
 ```
