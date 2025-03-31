@@ -20,7 +20,8 @@ If you missed out the logs.
 ```console
 sudo docker exec perdrix cat /data/tmp/welcome.html
 ```
-# If you want to contribute
+# How to contribute to Drumee Team
+
 ## Backend
 
 ```console
