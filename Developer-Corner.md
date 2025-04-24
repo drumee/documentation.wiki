@@ -24,7 +24,7 @@ Once the installation successfully completed, you need to update domain name res
 ```console
 sudo vi /etc/dhcp/dhclient.conf
 ```
-And add *prendend domain-name-servers PRIVATE_IP4* where PRIVATE_IP4 being your private IP4 address
+And add *prepend domain-name-servers PRIVATE_IP4* where PRIVATE_IP4 being your private IP4 address
 # How to contribute to Drumee Team
 
 ## Backend
