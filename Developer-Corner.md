@@ -20,11 +20,25 @@ If you missed out the logs.
 ```console
 sudo docker exec perdrix cat /data/tmp/welcome.html
 ```
-Once the installation successfully completed, you need to update domain name resolver
+
+Once the installation successfully completed, you need to update domain name resolver. 
+First, check that the local DNS has been properly setup and is running.
+
+```console
+dig local.drumee A @localhost
+```
+You should see the response like extract below.
+...
+;; ANSWER SECTION:
+local.drumee.		60	IN	A	PRIVATE_IP4
+...
+
+Now, we need to tell our localhost that we have a local DNS, which should be considered as the first one to dig from.
+
 ```console
 sudo vi /etc/dhcp/dhclient.conf
 ```
-And uncomment the line *prepend domain-name-servers 127.0.0.1* to register your local DNS as a nameserver. You may replace 127.0.0.1 by  PRIVATE_IP4, with being your private IP4 address. In that case, you may need to declare this address a fixed, so that your DNS server will be reachable from your LAN as well.
+Uncomment the line *prepend domain-name-servers 127.0.0.1* to register our local DNS as a nameserver. You may replace 127.0.0.1 by  PRIVATE_IP4, with being your private IP4 address. In that case, you may need to declare this address a fixed, so that your DNS server will be reachable from your LAN as well.
 
 # How to contribute to Drumee Team
 
