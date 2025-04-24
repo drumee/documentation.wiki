@@ -4,7 +4,10 @@
 - Check [dependencies and requirements](https://github.com/drumee/documentation/wiki/Dependencies-and-requirements)
 - Install Docker Engine from [the offical documentation](https://docs.docker.com/engine/install/debian/)
 - Download the docker compose template from [here](https://github.com/drumee/documentation/blob/main/templates/docker/devel-template.yaml)
-- It's recommended to change your IP-V4 address (PRIVATE_IP) from DHCP to fixed, at least PRIVATE_IP must be added to the DNS list. ![Here is an example](https://github.com/drumee/documentation/blob/main/images/private-ip4.png)
+- It's recommended to change your IP-V4 address (PRIVATE_IP) from DHCP to fixed, at least PRIVATE_IP must be added to the DNS list. 
+
+![Here is an example](https://github.com/drumee/documentation/blob/main/images/private-ip4.png)
+
 - Change the settings in the Docker Compose file. Pay attention to the variable PRIVATE_IP4. Set it to the value previously selected. This way, your Drumee server is also reachable through your LAN, if you have one. If PRIVATE_IP4 is not set,127.0.0.1 will be used as default.
 
 Once you're done with the settings, create the container as follow.
