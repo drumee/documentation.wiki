@@ -24,7 +24,8 @@ Once the installation successfully completed, you need to update domain name res
 ```console
 sudo vi /etc/dhcp/dhclient.conf
 ```
-And add *prepend domain-name-servers PRIVATE_IP4* where PRIVATE_IP4 being your private IP4 address
+And uncomment the line *prepend domain-name-servers 127.0.0.1* to register your local DNS as a nameserver. You may replace 127.0.0.1 by  PRIVATE_IP4, with being your private IP4 address. In that case, you may need to declare this address a fixed, so that your DNS server will be reachable from your LAN as well.
+
 # How to contribute to Drumee Team
 
 ## Backend
